@@ -129,6 +129,6 @@ The dashboard reveals **sales concentration in major cities** and a **strong on-
 
 ---
 
-© 2025 Sherly Yulianty – Data Analytics & Data Science Portfolio
+© 2026 Sherly Yulianty – Data Analytics & Data Science Portfolio
 
 
